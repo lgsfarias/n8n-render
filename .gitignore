@@ -1,0 +1,25 @@
+# Arquivos e pastas locais do n8n
+.n8n/
+n8n_storage/
+*.sqlite
+*.db
+
+# Arquivos de configuração locais
+.env
+.env.local
+.env.*.local
+
+# Logs e cache
+*.log
+logs/
+.cache/
+.tmp/
+tmp/
+
+# Arquivos do sistema
+.DS_Store
+Thumbs.db
+
+# Docker
+*.pid
+docker-compose.override.yml
